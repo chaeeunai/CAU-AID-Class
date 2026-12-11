@@ -64,4 +64,4 @@ This project is licensed under the [MIT License](LICENSE).
 ---
 
 ## Author
-Developed by [YOUR_NAME](https://github.com/YOUR_GITHUB_ID)
+Developed by [chaeeunai](https://github.com/chaeeunai)
